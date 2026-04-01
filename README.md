@@ -1,0 +1,1 @@
+# Ripple — Drop something warm into the world.

@@ -1,0 +1,7 @@
+.env
+.claude/
+.agents/
+skills-lock.json
+ARCHITECTURE.md
+BRAINSTORM.md
+WALKTHROUGH.md
